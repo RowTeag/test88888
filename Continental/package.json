@@ -1,0 +1,13 @@
+{
+  "name": "Continental",
+  "version": "1.0.0",
+  "description": "Continental landing assets",
+  "main": "index.js",
+  "scripts": {
+    "start": "node start.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {}
+}
